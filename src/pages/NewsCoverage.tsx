@@ -21,6 +21,11 @@ const newsCoverage = [
     title: "Trenches leading cause for elephant injuries: Study",
     outlet: "The Times of India",
     url: "https://timesofindia.indiatimes.com/city/mangaluru/trenches-leading-cause-for-elephant-injuries-study/articleshow/124395031.cms"
+  },
+  {
+    title: "Rainfall strongest environmental factor linked to elephant occurrence in southern Western Ghats: CWS study",
+    outlet: "The Hindu",
+    url: "https://www.thehindu.com/news/national/karnataka/rainfall-strongest-environmental-factor-linked-to-elephant-occurrence-in-southern-western-ghats-cws-study/article71217310.ece"
   }
 ];
 
