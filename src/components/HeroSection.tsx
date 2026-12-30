@@ -69,7 +69,7 @@ const HeroSection = () => {
                 className="bg-gradient-to-r from-lime-400 via-emerald-400 to-teal-500 text-slate-900 font-semibold hover:from-lime-300 hover:via-emerald-300 hover:to-teal-400 border-0"
                 asChild
               >
-                <a href="https://www.nature.com/articles/s41598-025-14867-3" target="_blank" rel="noopener noreferrer">
+                <a href="https://link.springer.com/article/10.1007/s00267-026-02556-4" target="_blank" rel="noopener noreferrer">
                   Read my latest publication
                 </a>
               </Button>
